@@ -1,4 +1,4 @@
-#!/bin/bash
+zphisher.sh#!/bin/bash
 
 ##   Zphisher 	: 	Automated Phishing Tool
 ##   Author 	: 	TAHMID RAYAT 
