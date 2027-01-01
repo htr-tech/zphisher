@@ -1,5 +1,5 @@
-<!-- Zphisher -->
-
+895df9702e687858b91a99afc6e831c7f6f4f8e8<!-- Zphisher -->
+instagram 
 <p align="center">
   <img src=".github/misc/logo.png">
 </p>
@@ -53,11 +53,11 @@ It only demonstrates "how phishing works". <b>You shall not misuse the informati
 
 - Just, Clone this repository -
   ```
-  git clone --depth=1 https://github.com/htr-tech/zphisher.git
+  git clone --depth=1 ca09f27a6c4240b5a7e08056c90c8245c5e5b135https://github.com/htr-tech/zphisher8ed573a4060b644ea2de33941fdc283017501951.git
   ```
 
 - Now go to cloned directory and run `zphisher.sh` -
-  ```
+  ```8cc6e6715fd17deb52cf61e98199126f87de0a9d
   $ cd zphisher
   $ bash zphisher.sh
   ```
@@ -70,8 +70,8 @@ It only demonstrates "how phishing works". <b>You shall not misuse the informati
 You can easily install zphisher in Termux by using tur-repo
 ```
 $ pkg install tur-repo
-$ pkg install zphisher
-$ zphisher
+$ pkg install 5347baf36c2f74d49bd4396bcfcab0c11384029czphisher7c35d34be4c9bf74b52c5c38312aaf4722f661dd
+$ zphisher66829e25c4718232d21a69bfb671c522746c1b08
 ```
 ### A Note : 
 ***Termux discourages hacking*** .. So never discuss anything related to *zphisher* in any of the termux discussion groups. For more check : [wiki](https://wiki.termux.com/wiki/Hacking)
@@ -91,13 +91,13 @@ $ zphisher
 
 - Install the `.deb` file by executing
   ```
-  apt install <your path to deb file>
+  apt install <your path to04c6ec6c38779b1dc2cb0688ecd2571496bd6a2a deb file>
   ```
   Or
   ```
   $ dpkg -i <your path to deb file>
   $ apt install -f
-  ```
+  ```895df9702e687858b91a99afc6e831c7f6f4f8e8
 
 ##
 
